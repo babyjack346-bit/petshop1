@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Pause, Play, Heart } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
 import { WaveDivider } from './WaveDivider';
+import { MEDIA_ASSETS } from '../assets/media';
 
 interface MomentItem {
   id: string;
@@ -17,42 +18,42 @@ const MOMENTS: MomentItem[] = [
     id: 'm1',
     caption: 'Carinho em dose dupla na área externa',
     type: 'image',
-    src: '/assets/aistudio/SaveClip.App_652794811_18074397371449343_989744207657137971_n_dd835a91.jpg',
+    src: MEDIA_ASSETS.realCaretakerGroup,
     aspect: 'w-[280px] sm:w-[340px] h-[360px] sm:h-[420px]',
   },
   {
     id: 'm2',
     caption: 'Mergulho e alegria na piscina Aldeia Pet',
     type: 'video',
-    src: '/assets/aistudio/SaveClip.App_AQPOAlre7uAwv9LSUN8cohOLsPqQrk1R7WfLl783GOGnoGcVqgU1MxBh1yMkZSw3wSF3cBweS5GTAzGaEoqaobRA3AYc8eAH07aURbg_48906469.mp4',
+    src: MEDIA_ASSETS.poolVideo,
     aspect: 'w-[250px] sm:w-[290px] h-[360px] sm:h-[420px]',
   },
   {
     id: 'm3',
     caption: 'Beijo carinhoso depois das brincadeiras',
     type: 'image',
-    src: '/assets/aistudio/SaveClip.App_655230796_18068981279278292_8557381919132687942_n_3091d3e3.jpg',
+    src: MEDIA_ASSETS.realBorderCollieKiss,
     aspect: 'w-[280px] sm:w-[340px] h-[360px] sm:h-[420px]',
   },
   {
     id: 'm4',
     caption: 'Corrida feliz no gramado ensolarado',
     type: 'image',
-    src: '/src/assets/images/service_daycare_social_1796394765166.jpg',
+    src: MEDIA_ASSETS.serviceDaycareSocial,
     aspect: 'w-[340px] sm:w-[440px] h-[360px] sm:h-[420px]',
   },
   {
     id: 'm5',
     caption: 'Soneca tranquila no lounge dos gatos',
     type: 'image',
-    src: '/src/assets/images/space_cat_lounge_1796394766833.jpg',
+    src: MEDIA_ASSETS.spaceCatLounge,
     aspect: 'w-[310px] sm:w-[380px] h-[360px] sm:h-[420px]',
   },
   {
     id: 'm6',
     caption: 'Descanso merecido após um dia inteiro de diversão',
     type: 'image',
-    src: '/src/assets/images/service_hospedagem_suite_1796394764620.jpg',
+    src: MEDIA_ASSETS.serviceHospedagemSuite,
     aspect: 'w-[330px] sm:w-[420px] h-[360px] sm:h-[420px]',
   },
 ];

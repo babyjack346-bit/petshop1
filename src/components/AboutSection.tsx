@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { ArrowRight, Heart, PawPrint } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
 import { WaveDivider } from './WaveDivider';
+import { MEDIA_ASSETS } from '../assets/media';
 
 interface AboutSectionProps {
   onOpenWhatsApp: (presetService?: string) => void;
@@ -88,7 +89,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
               <div className="col-span-7 relative">
                 <div className="overflow-hidden rounded-[2.25rem_1.25rem_2.5rem_1.5rem] shadow-xl aspect-[3/4] bg-[#0B2F3D]">
                   <SmartMedia
-                    src="/assets/aistudio/SaveClip.App_652794811_18074397371449343_989744207657137971_n_dd835a91.jpg"
+                    src={MEDIA_ASSETS.realCaretakerGroup}
                     alt="Cuidadora da Aldeia Pet abraçada com cães felizes na área externa"
                     className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105"
                     containerClassName="w-full h-full"
@@ -100,7 +101,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
               <div className="col-span-5 relative mt-10 sm:mt-16">
                 <div className="overflow-hidden rounded-[1.5rem_2.5rem_1.5rem_2.25rem] shadow-xl aspect-[3/4] bg-[#0B2F3D] ring-4 ring-[#FAF5EC]">
                   <SmartMedia
-                    src="/assets/aistudio/SaveClip.App_655230796_18068981279278292_8557381919132687942_n_3091d3e3.jpg"
+                    src={MEDIA_ASSETS.realBorderCollieKiss}
                     alt="Momento de carinho genuíno entre Border Collie e equipe Aldeia Pet"
                     className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
                     containerClassName="w-full h-full"

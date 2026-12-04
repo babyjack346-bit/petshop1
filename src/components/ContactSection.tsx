@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { MessageCircle, Phone } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
 import { WaveDivider } from './WaveDivider';
+import { MEDIA_ASSETS } from '../assets/media';
 
 interface ContactSectionProps {
   onOpenWhatsApp: (presetService?: string) => void;
@@ -35,7 +36,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenWhatsApp }
               />
               <div className="relative overflow-hidden rounded-[2.75rem_1.75rem_3.25rem_2rem] aspect-[4/3] shadow-2xl bg-[#0B2F3D]">
                 <SmartMedia
-                  src="/src/assets/images/contact_happy_dog_1796394767481.jpg"
+                  src={MEDIA_ASSETS.contactHappyDog}
                   alt="Cachorro Golden Retriever feliz e gato descansando juntos na Aldeia Pet"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   containerClassName="w-full h-full"

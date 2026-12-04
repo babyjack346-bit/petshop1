@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Maximize2, X, Heart, ArrowRight } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
+import { MEDIA_ASSETS } from '../assets/media';
 
 interface SpacesSectionProps {
   onOpenWhatsApp: (presetService?: string) => void;
@@ -24,7 +25,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Suítes para Cães',
     description: 'Dormitórios individuais e acolhedores com camas ortopédicas, climatização e tranquilidade.',
     type: 'image',
-    src: '/src/assets/images/service_hospedagem_suite_1796394764620.jpg',
+    src: MEDIA_ASSETS.serviceHospedagemSuite,
     spanClass: 'lg:col-span-7 aspect-[16/10]',
   },
   {
@@ -33,7 +34,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Suítes & Lounge Felino',
     description: 'Espaço silencioso e verticalizado exclusivo para gatos, com nichos elevados e luz natural.',
     type: 'image',
-    src: '/src/assets/images/space_cat_lounge_1796394766833.jpg',
+    src: MEDIA_ASSETS.spaceCatLounge,
     spanClass: 'lg:col-span-5 aspect-[4/3] lg:aspect-auto lg:h-full',
   },
   {
@@ -42,7 +43,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Piscina & Splash Resort',
     description: 'Área aquática rasa e segura com fontes interativas para refrescar e estimular os cães.',
     type: 'video',
-    src: '/assets/aistudio/SaveClip.App_AQPOAlre7uAwv9LSUN8cohOLsPqQrk1R7WfLl783GOGnoGcVqgU1MxBh1yMkZSw3wSF3cBweS5GTAzGaEoqaobRA3AYc8eAH07aURbg_48906469.mp4',
+    src: MEDIA_ASSETS.poolVideo,
     spanClass: 'lg:col-span-4 aspect-[4/5] lg:aspect-[4/4]',
   },
   {
@@ -51,7 +52,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Pátio de Brincadeiras',
     description: 'Gramado amplo e cercado para corrida, socialização supervisionada e enriquecimento ambiental.',
     type: 'image',
-    src: '/src/assets/images/service_daycare_social_1796394765166.jpg',
+    src: MEDIA_ASSETS.serviceDaycareSocial,
     spanClass: 'lg:col-span-4 aspect-[4/3] lg:aspect-[4/4]',
   },
   {
@@ -60,7 +61,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Convivência com Carinho',
     description: 'Áreas sombreadas de descanso e interação próxima com nossa equipe durante todo o dia.',
     type: 'image',
-    src: '/assets/aistudio/SaveClip.App_652794811_18074397371449343_989744207657137971_n_dd835a91.jpg',
+    src: MEDIA_ASSETS.realCaretakerGroup,
     spanClass: 'lg:col-span-4 aspect-[4/3] lg:aspect-[4/4]',
   },
   {
@@ -69,7 +70,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Spa & Bem-Estar',
     description: 'Momentos tranquilos de higiene, relaxamento e pausa entre as atividades recreativas.',
     type: 'image',
-    src: '/src/assets/images/service_banho_tosa_1796394766123.jpg',
+    src: MEDIA_ASSETS.serviceBanhoTosa,
     spanClass: 'lg:col-span-6 aspect-[16/10]',
   },
   {
@@ -78,7 +79,7 @@ const SPACES: SpaceGalleryItem[] = [
     title: 'Jardim de Estímulos',
     description: 'Espaço reservado ao ar livre para atividades educativas, foco e socialização gentil.',
     type: 'image',
-    src: '/src/assets/images/service_adestramento_1796394766298.jpg',
+    src: MEDIA_ASSETS.serviceAdestramento,
     spanClass: 'lg:col-span-6 aspect-[16/10]',
   },
 ];

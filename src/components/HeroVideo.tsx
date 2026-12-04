@@ -1,5 +1,6 @@
 import React from 'react';
 import { WaveDivider } from './WaveDivider';
+import { MEDIA_ASSETS } from '../assets/media';
 
 export const HeroVideo: React.FC = () => {
   return (
@@ -9,7 +10,7 @@ export const HeroVideo: React.FC = () => {
       className="relative w-full h-[100svh] min-h-[540px] max-h-[1080px] bg-[#0B2F3D] overflow-hidden"
     >
       <video
-        src="/assets/aistudio/Subtle_animation_of_animal_scene_c4c6ca73_213fdab4.mp4"
+        src={MEDIA_ASSETS.heroVideo}
         autoPlay
         loop
         muted

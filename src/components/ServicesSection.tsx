@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { ArrowUpRight, Heart } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
 import { WaveDivider } from './WaveDivider';
+import { MEDIA_ASSETS } from '../assets/media';
 
 interface ServicesSectionProps {
   onOpenWhatsApp: (presetService?: string) => void;
@@ -30,7 +31,7 @@ const SERVICES: ServiceItem[] = [
     description:
       'Um ambiente acolhedor para seu pet descansar e receber todo o cuidado necessário.',
     mediaType: 'image',
-    mediaSrc: '/src/assets/images/service_hospedagem_suite_1796394764620.jpg',
+    mediaSrc: MEDIA_ASSETS.serviceHospedagemSuite,
     mediaAlt: 'Suíte aconchegante da Hospedagem Pet na Aldeia Pet',
     accentColor: '#F5C33B',
     organicRadius: 'rounded-[3rem_1.5rem_3.5rem_1.75rem]',
@@ -43,7 +44,7 @@ const SERVICES: ServiceItem[] = [
     description:
       'Diversão, socialização, atividades e acompanhamento durante o dia.',
     mediaType: 'image',
-    mediaSrc: '/src/assets/images/service_daycare_social_1796394765166.jpg',
+    mediaSrc: MEDIA_ASSETS.serviceDaycareSocial,
     mediaAlt: 'Cães brincando ao ar livre no Day Care da Aldeia Pet',
     accentColor: '#3CC2D2',
     organicRadius: 'rounded-[1.75rem_3.5rem_1.5rem_3rem]',
@@ -56,7 +57,7 @@ const SERVICES: ServiceItem[] = [
     description:
       'Higiene, beleza e bem-estar com atenção especial.',
     mediaType: 'image',
-    mediaSrc: '/src/assets/images/service_banho_tosa_1796394766123.jpg',
+    mediaSrc: MEDIA_ASSETS.serviceBanhoTosa,
     mediaAlt: 'Cachorro relaxado após sessão de banho e tosa',
     accentColor: '#EA5948',
     organicRadius: 'rounded-[3.5rem_2rem_2.5rem_1.5rem]',
@@ -69,8 +70,7 @@ const SERVICES: ServiceItem[] = [
     description:
       'Momentos de diversão, movimento e experiências especiais.',
     mediaType: 'video',
-    mediaSrc:
-      '/assets/aistudio/SaveClip.App_AQPOAlre7uAwv9LSUN8cohOLsPqQrk1R7WfLl783GOGnoGcVqgU1MxBh1yMkZSw3wSF3cBweS5GTAzGaEoqaobRA3AYc8eAH07aURbg_48906469.mp4',
+    mediaSrc: MEDIA_ASSETS.poolVideo,
     mediaAlt: 'Cães se divertindo na piscina recreativa da Aldeia Pet',
     accentColor: '#3CC2D2',
     organicRadius: 'rounded-[2rem_3.5rem_2rem_3rem]',
@@ -83,7 +83,7 @@ const SERVICES: ServiceItem[] = [
     description:
       'Atividades educativas para estimular o desenvolvimento e o comportamento.',
     mediaType: 'image',
-    mediaSrc: '/src/assets/images/service_adestramento_1796394766298.jpg',
+    mediaSrc: MEDIA_ASSETS.serviceAdestramento,
     mediaAlt: 'Sessão de adestramento positivo no jardim da Aldeia Pet',
     accentColor: '#F5C33B',
     organicRadius: 'rounded-[2.75rem_1.5rem_3rem_2.25rem]',
